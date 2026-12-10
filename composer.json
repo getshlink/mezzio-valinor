@@ -1,5 +1,5 @@
 {
-  "name": "mezzio/mezzio-valinor",
+  "name": "shlink/mezzio-valinor",
   "description": "Mezzio and Valinor integration layer: convert PSR-7 requests to well-typed data structures",
   "license": "BSD-3-Clause",
   "keywords": [
@@ -36,7 +36,7 @@
     }
   },
   "require": {
-    "php": "~8.4.0 || ~8.5.0",
+    "php": "~8.4.0 || ~8.5.0 || ~8.6.0",
     "cuyz/valinor": "^2.4.0",
     "mezzio/mezzio-router": "^4.2.0",
     "psr/container": "^1.0 || ^2.0",
